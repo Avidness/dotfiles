@@ -9,9 +9,8 @@
 - New apps: use the scaffold-app skill instead of setting up by hand.
 
 ## Working rules
-- Every project has a justfile. Use `just <task>`, not raw commands.
 - Write or update a failing test before the implementation.
-- A task is done only when `just check` passes. Show the output.
+- A task is done only when the project's own checks (build, lint, tests, as its docs say) pass. Show the output.
 - Small, focused changes. Don't refactor unrelated code.
 - No new dependency without one sentence on why.
 - Never read or edit .env files; use .env.example.
